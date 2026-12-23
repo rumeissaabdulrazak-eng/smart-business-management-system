@@ -106,3 +106,7 @@ analytics will be considered in future versions.
 ## 10. Use Case Diagram
 
 ![SBMS Use Case Diagram](diagrams/use-case-diagram.png)
+
+## 11. Class Diagram
+
+![SBMS Class Diagram](diagrams/class-diagram.png)
