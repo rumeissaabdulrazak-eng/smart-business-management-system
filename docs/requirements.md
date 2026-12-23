@@ -102,3 +102,7 @@ authentication and a basic dashboard.
 
 Advanced reporting, multiple warehouses and predictive
 analytics will be considered in future versions.
+
+## 10. Use Case Diagram
+
+![SBMS Use Case Diagram](diagrams/use-case-diagram.png)
